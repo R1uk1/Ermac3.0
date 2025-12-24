@@ -1,0 +1,35 @@
+export interface INode {
+    accessibilityFocused: boolean
+    bounds: {
+        centerX: number,
+        centerY: number,
+        width: number,
+        height: number,
+        top: number,
+        left: number,
+        right: number,
+        bottom: number,
+
+    focused: boolean,
+    hash: string,
+    hintText: string,
+    id: string,
+    importantForAccessibility: boolean,
+    index: number,
+    inputType: number,
+    longClickable: boolean,
+    maxTextLength: number,
+    movementGranularities: number,
+    multiLine: boolean,
+    password: boolean,
+    pkg:"com.github.cmzf.androidinspector"
+    scrollable: boolean,
+    selected: boolean,
+    showingHintText: boolean,
+    text: string,
+    textSelectionEnd: number,
+    textSelectionStart: number,
+    isVisibleToUser: boolean,
+    windowId: number,
+    xpath: string,
+}
